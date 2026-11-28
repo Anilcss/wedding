@@ -1,8 +1,8 @@
 import { WeddingConfig } from '../models/wedding.models';
 
 export const WEDDING_CONFIG: WeddingConfig = {
-  groomName: 'Anil Krishna Jorapur',
-  brideName: 'Sushmitha Gururaj Bhat',
+  groomName: 'Anil',
+  brideName: 'Sushmitha',
   invitationText: 'With the blessings of our elders and families, we invite you to share in our Mangala Kalyana.',
   weddingDateTime: '2027-03-14T11:00:00+05:30',
   reception: {
