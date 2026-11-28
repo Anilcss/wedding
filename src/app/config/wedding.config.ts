@@ -30,7 +30,7 @@ export const WEDDING_CONFIG: WeddingConfig = {
     title: 'Our Sacred Beginning',
     paragraphs: [
       'Some stories begin quietly and grow into something extraordinary. Ours is a celebration of friendship, family, laughter and a promise for a lifetime.',
-      'With hearts full of joy, Anil and Sushmitha invite you to share in the beginning of their forever.',
+      'With hearts full of joy, Sushmitha and Anil invite you to share in the beginning of their forever.',
     ],
   },
   gallery: [
