@@ -39,8 +39,11 @@ import { Component, EventEmitter, Output, signal } from '@angular/core';
     .door { position: absolute; bottom: 0; width: 50.2%; height: 100%; background: linear-gradient(90deg, #32160f, #5b241a 48%, #32160f); border: 7px solid #b8954d; box-shadow: inset 0 0 0 3px #4a0717, inset 0 0 28px #120805, 0 12px 35px rgba(0,0,0,.55); transition: transform 1.8s cubic-bezier(.65,.05,.36,1); }
     .door-left { left: 0; transform-origin: left center; border-right: 2px solid #d4af37; }
     .door-right { right: 0; transform-origin: right center; border-left: 2px solid #d4af37; }
-    .opening .door-left { transform: rotateY(-112deg); }
-    .opening .door-right { transform: rotateY(112deg); }
+    .opening .door-left { animation: open-door-left 1.8s cubic-bezier(.65,.05,.36,1) forwards; }
+    .opening .door-right { animation: open-door-right 1.8s cubic-bezier(.65,.05,.36,1) forwards; }
+    .door { will-change: transform; backface-visibility: hidden; }
+    @keyframes open-door-left { 0% { transform: perspective(1200px) rotateY(0deg) translateX(0); } 100% { transform: perspective(1200px) rotateY(-112deg) translateX(-8%); } }
+    @keyframes open-door-right { 0% { transform: perspective(1200px) rotateY(0deg) translateX(0); } 100% { transform: perspective(1200px) rotateY(112deg) translateX(8%); } }
     .panel { position: absolute; inset: 9%; border: 2px solid #d4af37; box-shadow: inset 0 0 0 8px rgba(74,7,23,.55), inset 0 0 0 10px rgba(212,175,55,.5); display: grid; place-items: center; }
     .panel:before, .panel:after { content: ''; position: absolute; width: 70%; aspect-ratio: 1; border: 1px solid rgba(212,175,55,.8); transform: rotate(45deg); }
     .panel:after { width: 42%; }
@@ -63,8 +66,10 @@ export class IntroComponent {
   protected readonly particles = Array.from({ length: 18 });
 
   openInvitation(): void {
-    this.opening.set(true);
-    this.entered.emit();
+    requestAnimationFrame(() => {
+      this.opening.set(true);
+      this.entered.emit();
+    });
     window.setTimeout(() => { this.closed.set(true); }, 1800);
   }
 
