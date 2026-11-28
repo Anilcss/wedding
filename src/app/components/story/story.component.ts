@@ -9,11 +9,11 @@ interface StoryConfig { eyebrow: string; title: string; paragraphs: string[]; }
     <section class="story" aria-labelledby="story-title">
       <div class="photos" aria-label="Couple photographs">
         <figure class="photo photo-main">
-          <img src="/assets/anil.jpg" alt="Anil Krishna Jorapur" />
+          <img src="/assets/anil.jpg" alt="Anil" />
           <figcaption>Anil</figcaption>
         </figure>
         <figure class="photo photo-small">
-          <img src="/assets/sushmitha.jpg" alt="Sushmitha Gururaj Bhat" />
+          <img src="/assets/sushmitha.jpg" alt="Sushmitha" />
           <figcaption>Sushmitha</figcaption>
         </figure>
       </div>
