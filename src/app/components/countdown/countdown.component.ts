@@ -10,7 +10,7 @@ interface CountdownValue { days: number; hours: number; minutes: number; seconds
   template: `
     <section class="countdown-section" aria-labelledby="countdown-title">
       <p class="eyebrow">COUNTING THE MOMENTS</p>
-      <h2 id="countdown-title">Until We Say “I Do”</h2>
+        <h2 id="countdown-title">Countdown to the Wedding</h2>
       @if (arrived()) {
         <p class="celebration">Today, forever begins. Let the celebration start!</p>
       } @else {
