@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Marcellus&family=Tiro+Kannada:ital@0;1&display=swap');
+
+:root { --maroon: #4a0717; --gold: #d4af37; --antique-gold: #b8954d; --ivory: #fff8e9; --brown: #29160f; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; overflow-x: hidden; background: var(--ivory); color: var(--brown); font-family: 'Tiro Kannada', 'Cormorant Garamond', Georgia, serif; }
+button, input, select, textarea { font: inherit; }
+img { display: block; max-width: 100%; }
+::selection { background: var(--gold); color: var(--brown); }
+section { scroll-margin-top: 1rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
