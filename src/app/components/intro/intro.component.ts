@@ -41,9 +41,9 @@ import { Component, EventEmitter, Output, signal } from '@angular/core';
     .door-right { right: 0; transform-origin: right center; border-left: 2px solid #d4af37; }
     .opening .door-left { animation: open-door-left 1.8s cubic-bezier(.65,.05,.36,1) forwards; }
     .opening .door-right { animation: open-door-right 1.8s cubic-bezier(.65,.05,.36,1) forwards; }
-    .door { will-change: transform; backface-visibility: hidden; }
-    @keyframes open-door-left { 0% { transform: perspective(1200px) rotateY(0deg) translateX(0); } 100% { transform: perspective(1200px) rotateY(-112deg) translateX(-8%); } }
-    @keyframes open-door-right { 0% { transform: perspective(1200px) rotateY(0deg) translateX(0); } 100% { transform: perspective(1200px) rotateY(112deg) translateX(8%); } }
+    .door { will-change: transform; backface-visibility: hidden; transform: translate3d(0,0,0); }
+    @keyframes open-door-left { 0% { transform: translate3d(0,0,0); } 100% { transform: translate3d(-105%,0,0); } }
+    @keyframes open-door-right { 0% { transform: translate3d(0,0,0); } 100% { transform: translate3d(105%,0,0); } }
     .panel { position: absolute; inset: 9%; border: 2px solid #d4af37; box-shadow: inset 0 0 0 8px rgba(74,7,23,.55), inset 0 0 0 10px rgba(212,175,55,.5); display: grid; place-items: center; }
     .panel:before, .panel:after { content: ''; position: absolute; width: 70%; aspect-ratio: 1; border: 1px solid rgba(212,175,55,.8); transform: rotate(45deg); }
     .panel:after { width: 42%; }

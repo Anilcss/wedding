@@ -12,7 +12,7 @@
 </main>
 <app-footer [groom]="config.groomName" [bride]="config.brideName" />
 
-<audio #music [src]="config.musicPath" loop preload="metadata"></audio>
+<audio #music [src]="config.musicPath" preload="metadata"></audio>
 <button class="music-toggle" type="button" (click)="toggleMusic(music)" [attr.aria-label]="musicPlaying() ? 'Pause background music' : 'Play background music'" [attr.aria-pressed]="musicPlaying()">
   <span class="music-icon" [class.playing]="musicPlaying()" aria-hidden="true">{{ musicPlaying() ? '❚❚' : '♪' }}</span>
   <span>{{ musicPlaying() ? 'Pause' : 'Music' }}</span>
