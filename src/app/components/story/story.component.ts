@@ -21,7 +21,7 @@ interface StoryConfig { eyebrow: string; title: string; paragraphs: string[]; }
         <p class="eyebrow">{{ story().eyebrow }}</p>
         <h2 id="story-title">{{ story().title }}</h2>
         @for (paragraph of story().paragraphs; track $index) { <p class="paragraph">{{ paragraph }}</p> }
-        <div class="signature">Anil <i>&</i> Sushmitha</div>
+        <div class="signature">Sushmitha <i>&</i> Anil</div>
       </div>
     </section>
   `,

@@ -7,7 +7,7 @@ import { Component, input } from '@angular/core';
     <footer>
       <div class="ornament">SHUBHA MANGALA MANGALA</div>
       <p>With love and blessings,</p>
-      <h2>{{ groomShort }} <i>&amp;</i> {{ brideShort }}</h2>
+      <h2>{{ brideShort }} <i>&amp;</i> {{ groomShort }}</h2>
       <small>13 &amp; 14 March 2027</small>
     </footer>
   `,
