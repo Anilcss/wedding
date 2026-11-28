@@ -13,7 +13,7 @@ import { Component, EventEmitter, Output, signal } from '@angular/core';
         <div class="invitation-mark">
           <div class="flourish">SRI</div>
           <p>MANGALA KALYANA</p>
-          <h1>Anil <i>&</i> Sushmitha</h1>
+          <h1>Sushmitha <i>&</i> Anil</h1>
         </div>
         <div class="doors" aria-hidden="true">
           <div class="door door-left"><div class="panel"><span>✦</span></div></div>
