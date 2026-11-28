@@ -12,7 +12,7 @@ import { WeddingConfig } from '../../models/wedding.models';
       <div class="mandap-flowers right" aria-hidden="true">✿ ✿ ✿</div>
       <div class="hero-content">
         <p class="eyebrow">WITH THE BLESSINGS OF OUR FAMILIES</p>
-        <h1 id="couple-title"><span>{{ config().groomName }}</span><b>&</b><span>{{ config().brideName }}</span></h1>
+         <h1 id="couple-title"><span>{{ config().brideName }}</span><b>&</b><span>{{ config().groomName }}</span></h1>
         <div class="divider"><i></i></div>
         <p class="invitation">{{ config().invitationText }}</p>
         <p class="date">13 &amp; 14 <span>March</span> 2027</p>
